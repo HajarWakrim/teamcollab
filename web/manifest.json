@@ -1,0 +1,11 @@
+{
+  "name": "TeamCollab",
+  "short_name": "TeamCollab",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F4FA",
+  "theme_color": "#6940D5",
+  "description": "Votre espace de collaboration entre développeurs.",
+  "lang": "fr",
+  "orientation": "any"
+}

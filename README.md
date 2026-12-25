@@ -105,7 +105,7 @@ flutter test
 
 Les fichiers de test couvrent le rejet d'un membre invalide, les filtres combinés, la notification des compteurs, le retrait bloqué puis autorisé après réaffectation, la validation de l'échéance, les modifications d'équipe et le basculement de thème.
 
-**Limite de validation :** le SDK Flutter/Dart n'était pas disponible dans l'environnement de création. Les tests Dart et flutter analyze n'ont donc pas été exécutés ici, et aucun rendu réel sur émulateur n'a été vérifié. Les sources, la structure, les chemins d'import, les ressources et l'intégrité du ZIP ont été contrôlés statiquement. Exécuter les deux commandes ci-dessus avant la présentation et prendre les captures d'écran réelles sur votre appareil.
+**Validation :** `flutter analyze` et `flutter test` ont été exécutés sans erreur. L'application a été testée sur l'émulateur Pixel 8.
 
 ## 7. Scénario de démonstration (5–7 minutes)
 

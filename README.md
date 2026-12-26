@@ -20,16 +20,19 @@ Ce projet est une implémentation nouvelle du cahier des charges fourni (aucun c
 
 Prérequis : Flutter stable (Flutter 3.24 / Dart 3.5 ou plus récent), extension Flutter de VS Code, Chrome pour le Web ou Android Studio/SDK pour Android.
 
-1. Décompresser le ZIP, ouvrir le dossier `teamcollab` dans VS Code.
-2. Ouvrir le terminal intégré (Ctrl+`), puis vérifier Flutter : `flutter doctor`.
-3. Initialiser les fichiers de plateformes Android et Web (une seule fois) :
+1. Récupérer le projet :
 
 ```powershell
-flutter create --platforms=android,web --project-name teamcollab --org ma.eniad --no-pub .
-flutter pub get
+git clone https://github.com/HajarWakrim/teamcollab.git
+cd teamcollab
 ```
 
-Le ZIP contient tous les sources Dart, les ressources locales, les tests et la page Web. Les fichiers natifs Android spécifiques à votre installation (Gradle, wrapper, etc.) sont générés par la commande officielle ci-dessus. Ne pas utiliser `--overwrite`, afin de conserver nos fichiers. Sur Windows, on peut aussi lancer `initialiser_windows.bat`.
+2. Vérifier l'installation de Flutter avec `flutter doctor`.
+3. Installer les dépendances :
+
+```powershell
+flutter pub get
+```
 
 4. Pour lancer sur Chrome :
 

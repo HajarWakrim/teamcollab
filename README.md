@@ -5,6 +5,17 @@ Application en français, identité visuelle violette et menthe, deux thèmes, p
 
 Ce projet est une implémentation nouvelle du cahier des charges fourni (aucun code source antérieur n'a été transmis). Les comptes, noms, équipes et contributions de démonstration sont fictifs. Aucune API, authentification ou base de données n'est nécessaire : les données sont en mémoire et sont réinitialisées lors d'un redémarrage complet de l'application, conformément au périmètre du sujet.
 
+## Équipe
+
+| Membre | Partie |
+|---|---|
+| [Hajar Wakrim](https://github.com/HajarWakrim) | Architecture et navigation |
+| [Malak Kamel](https://github.com/malak-oss) | Équipes, membres et rôles |
+| [Fatima Zahra Nadi](https://github.com/Nadifatimazahra) | Historique et filtres |
+| [Daraa Abir](https://github.com/daraaabir) | Accueil, suivi et échéances |
+| [Ezzaher Firdaousse](https://github.com/firdaousseezzaher1-droid) | Formulaire et validations |
+| [Ourahou Fatima Zahrae](https://github.com/fatyourahou5-debug) | Introduction, modèles Dart et README |
+
 ## 1. Installation sur Windows / VS Code
 
 Prérequis : Flutter stable (Flutter 3.24 / Dart 3.5 ou plus récent), extension Flutter de VS Code, Chrome pour le Web ou Android Studio/SDK pour Android.

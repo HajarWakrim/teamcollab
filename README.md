@@ -116,7 +116,7 @@ flutter test
 
 Les fichiers de test couvrent le rejet d'un membre invalide, les filtres combinés, la notification des compteurs, le retrait bloqué puis autorisé après réaffectation, la validation de l'échéance, les modifications d'équipe et le basculement de thème.
 
-**Validation :** `flutter analyze` et `flutter test` ont été exécutés sans erreur. L'application a été testée sur l'émulateur Pixel 8.
+**Validation :** tous les tests de `flutter test` réussissent. `flutter analyze` ne signale aucune erreur, seulement 9 remarques de style. L'application a été testée sur l'émulateur Pixel 8.
 
 ## 7. Scénario de démonstration (5–7 minutes)
 
